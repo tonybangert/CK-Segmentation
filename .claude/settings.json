@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "LS",
+      "cat",
+      "head",
+      "tail",
+      "wc",
+      "python -m pytest*",
+      "python analysis/*",
+      "jupyter*",
+      "pip install*",
+      "git status",
+      "git log*",
+      "git diff*",
+      "git branch*"
+    ],
+    "deny": [
+      "rm -rf /",
+      "git push --force"
+    ]
+  }
+}
