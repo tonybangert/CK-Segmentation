@@ -1,0 +1,13 @@
+Segment,Tier,Description,Tier Criteria,Recommended Action,Signal Strength,Win Rate Range
+Core Verticals,Tier 1,Industries with proven above-average win rates,Matches 3+ winning attributes with no disqualifiers,Pursue actively — prioritize for outbound and campaigns,Strong,41%–67%
+Core Verticals,Tier 2,Industries with proven above-average win rates,Matches 2 winning attributes OR 1 with strong win rate signal,"Pursue selectively — include in campaigns, monitor engagement",Strong,41%–67%
+Core Verticals,Tier 3,Industries with proven above-average win rates,Matches 1 winning attribute OR emerging segment,"Monitor — nurture passively, revisit quarterly",Strong,41%–67%
+Emerging Verticals,Tier 1,Industries with below-threshold win rates — monitor or deprioritize,Matches 3+ winning attributes with no disqualifiers,Pursue actively — prioritize for outbound and campaigns,Weak,27%–27%
+Emerging Verticals,Tier 2,Industries with below-threshold win rates — monitor or deprioritize,Matches 2 winning attributes OR 1 with strong win rate signal,"Pursue selectively — include in campaigns, monitor engagement",Weak,27%–27%
+Emerging Verticals,Tier 3,Industries with below-threshold win rates — monitor or deprioritize,Matches 1 winning attribute OR emerging segment,"Monitor — nurture passively, revisit quarterly",Weak,27%–27%
+Sweet Spot Company Size,Tier 1,Company size bands with highest win rates,Matches 3+ winning attributes with no disqualifiers,Pursue actively — prioritize for outbound and campaigns,Strong,43%–61%
+Sweet Spot Company Size,Tier 2,Company size bands with highest win rates,Matches 2 winning attributes OR 1 with strong win rate signal,"Pursue selectively — include in campaigns, monitor engagement",Strong,43%–61%
+Sweet Spot Company Size,Tier 3,Company size bands with highest win rates,Matches 1 winning attribute OR emerging segment,"Monitor — nurture passively, revisit quarterly",Strong,43%–61%
+High-Converting Channels,Tier 1,Acquisition channels with above-average conversion,Matches 3+ winning attributes with no disqualifiers,Pursue actively — prioritize for outbound and campaigns,Moderate,43%–61%
+High-Converting Channels,Tier 2,Acquisition channels with above-average conversion,Matches 2 winning attributes OR 1 with strong win rate signal,"Pursue selectively — include in campaigns, monitor engagement",Moderate,43%–61%
+High-Converting Channels,Tier 3,Acquisition channels with above-average conversion,Matches 1 winning attribute OR emerging segment,"Monitor — nurture passively, revisit quarterly",Moderate,43%–61%

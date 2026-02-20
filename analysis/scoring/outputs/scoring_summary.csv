@@ -1,0 +1,3 @@
+tier,count,avg_fit_score,min_fit_score,max_fit_score,pct_high_confidence
+Tier 2,7,54.0,54.0,54.0,85.7
+Tier 3,113,6.8,0.0,29.9,66.4

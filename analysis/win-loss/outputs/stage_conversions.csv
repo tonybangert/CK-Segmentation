@@ -1,0 +1,6 @@
+from_stage,to_stage,from_count,to_count,conversion_rate
+Appointment Scheduled,Qualified to Buy,212,200,94.3
+Qualified to Buy,Presentation Scheduled,200,194,97.0
+Presentation Scheduled,Decision Maker Bought-In,194,185,95.4
+Decision Maker Bought-In,Contract Sent,185,173,93.5
+Contract Sent,Closed Won,173,80,46.2

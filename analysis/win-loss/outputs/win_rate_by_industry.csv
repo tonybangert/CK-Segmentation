@@ -1,0 +1,11 @@
+industry,total_deals,wins,avg_deal_value,win_rate,sample_flag
+Professional Services,24,16,10848.0,66.7,
+Energy,2,1,19000.0,50.0,n<5
+Financial Services,22,9,27762.0,40.9,
+Healthcare,40,16,22212.0,40.0,
+Technology,49,19,21283.0,38.8,
+Retail & E-Commerce,11,4,11944.0,36.4,
+Real Estate,14,5,13750.0,35.7,
+Education,13,4,8583.0,30.8,
+Manufacturing,22,6,16810.0,27.3,
+Nonprofit,1,0,6000.0,0.0,n<5

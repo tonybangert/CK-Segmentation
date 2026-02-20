@@ -1,0 +1,11 @@
+dimension,value,win_rate,delta,sample_size
+buyer_title,VP of Marketing,15.4,-25.0,13
+buyer_title,Head of Growth,18.8,-21.6,16
+deal_source,Paid Search,20.8,-19.6,24
+deal_source,Social Media,22.9,-17.5,35
+industry,Manufacturing,27.3,-13.1,22
+deal_source,Email Marketing,30.4,-10.0,23
+industry,Education,30.8,-9.6,13
+company_size_band,Mid-Market,32.4,-8.0,37
+company_size_band,Upper Mid-Market,34.0,-6.4,50
+buyer_title,CMO,35.3,-5.1,17

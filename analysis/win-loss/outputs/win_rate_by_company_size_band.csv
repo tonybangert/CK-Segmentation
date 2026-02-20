@@ -1,0 +1,7 @@
+company_size_band,total_deals,wins,avg_deal_value,win_rate,sample_flag
+Large Enterprise,4,3,14500.0,75.0,n<5
+Enterprise,31,19,13741.0,61.3,
+Small,42,18,20923.0,42.9,
+Micro,18,7,17812.0,38.9,
+Upper Mid-Market,50,17,19990.0,34.0,
+Mid-Market,37,12,18473.0,32.4,

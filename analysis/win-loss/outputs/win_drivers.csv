@@ -1,0 +1,11 @@
+dimension,value,win_rate,delta,sample_size
+buyer_title,COO,78.6,38.2,14
+industry,Professional Services,66.7,26.3,24
+company_size_band,Enterprise,61.3,20.9,31
+deal_source,Direct Traffic,60.9,20.5,23
+deal_source,Organic Search,57.1,16.7,14
+deal_source,Referral,55.0,14.6,20
+buyer_title,Head of Demand Gen,50.0,9.6,16
+deal_source,Events,48.4,8.0,31
+buyer_title,Director of Business Development,45.5,5.1,22
+buyer_title,Director of Digital Marketing,45.5,5.1,11

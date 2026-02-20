@@ -1,0 +1,9 @@
+deal_source,total_deals,wins,avg_deal_value,win_rate,sample_flag
+Direct Traffic,23,14,17457.0,60.9,
+Organic Search,14,8,26208.0,57.1,
+Referral,20,11,18150.0,55.0,
+Events,31,15,20774.0,48.4,
+Partner,28,12,17173.0,42.9,
+Email Marketing,23,7,19214.0,30.4,
+Social Media,35,8,15250.0,22.9,
+Paid Search,24,5,18568.0,20.8,

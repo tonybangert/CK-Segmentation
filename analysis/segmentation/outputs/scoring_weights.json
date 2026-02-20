@@ -1,0 +1,29 @@
+{
+  "deal_source": {
+    "Direct Traffic": 50.7,
+    "Organic Search": 41.3,
+    "Referral": 36.1,
+    "Events": 19.8,
+    "Partner": 6.2,
+    "Social Media": 0,
+    "Paid Search": 0
+  },
+  "company_size_band": {
+    "Enterprise": 49.5,
+    "Small": 4.6
+  },
+  "industry": {
+    "Professional Services": 64.7,
+    "Financial Services": 1.0,
+    "Manufacturing": 0
+  },
+  "buyer_title": {
+    "COO": 94.6,
+    "Head of Demand Gen": 23.8,
+    "Director of Business Development": 12.6,
+    "Director of Digital Marketing": 12.6,
+    "Marketing Director": 1.2,
+    "Head of Growth": 0,
+    "VP of Marketing": 0
+  }
+}

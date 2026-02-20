@@ -1,0 +1,5 @@
+name,description,industries,win_rate_range,signal_strength,size_bands,sources
+Core Verticals,Industries with proven above-average win rates,"['Professional Services', 'Financial Services']",41%–67%,Strong,,
+Emerging Verticals,Industries with below-threshold win rates — monitor or deprioritize,['Manufacturing'],27%–27%,Weak,,
+Sweet Spot Company Size,Company size bands with highest win rates,,43%–61%,Strong,"['Enterprise', 'Small']",
+High-Converting Channels,Acquisition channels with above-average conversion,,43%–61%,Moderate,,"['Direct Traffic', 'Organic Search', 'Referral', 'Events', 'Partner']"

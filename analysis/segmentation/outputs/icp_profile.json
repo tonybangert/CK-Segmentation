@@ -1,0 +1,47 @@
+{
+  "firmographics": {
+    "target_industries": [
+      "Professional Services",
+      "Financial Services"
+    ],
+    "target_size_bands": [
+      "Enterprise",
+      "Small"
+    ]
+  },
+  "buyer_persona": {
+    "common_titles": [
+      "COO",
+      "Director of Business Development",
+      "Marketing Director",
+      "Marketing Manager",
+      "Head of Demand Gen"
+    ],
+    "title_distribution": {
+      "COO": 11,
+      "Director of Business Development": 10,
+      "Marketing Director": 9,
+      "Marketing Manager": 8,
+      "Head of Demand Gen": 8,
+      "CMO": 6,
+      "Director of Digital Marketing": 5,
+      "CEO": 5,
+      "Head of Growth": 3,
+      "VP of Marketing": 2
+    }
+  },
+  "triggers": [
+    "Inbound via Direct Traffic",
+    "Inbound via Organic Search",
+    "Inbound via Referral",
+    "Inbound via Events",
+    "Inbound via Partner"
+  ],
+  "disqualifiers": [
+    "deal_source: Social Media",
+    "deal_source: Paid Search",
+    "industry: Manufacturing",
+    "buyer_title: Head of Growth",
+    "buyer_title: VP of Marketing"
+  ]
+}

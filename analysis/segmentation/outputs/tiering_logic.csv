@@ -1,0 +1,4 @@
+tier,description,criteria,action,min_matches
+Tier 1,Highest-probability opportunities,Matches 3+ winning attributes with no disqualifiers,Pursue actively — prioritize for outbound and campaigns,3
+Tier 2,Good fit with partial signal match,Matches 2 winning attributes OR 1 with strong win rate signal,"Pursue selectively — include in campaigns, monitor engagement",2
+Tier 3,Exploratory opportunities,Matches 1 winning attribute OR emerging segment,"Monitor — nurture passively, revisit quarterly",1

@@ -1,0 +1,121 @@
+company_name,domain,industry,employee_count,company_size_band,city,state,tier,fit_score,rationale,confidence
+Luminary Health,luminaryhealth.com,Professional Services,2267.0,Enterprise,Nashville,TN,Tier 2,54.0,Company Size Band: Enterprise; Industry: Professional Services,High
+MeridianTech,meridiantech.com,Professional Services,2015.0,Enterprise,Dallas,TX,Tier 2,54.0,Company Size Band: Enterprise; Industry: Professional Services,High
+Zenith Partners,zenithpartners.com,Professional Services,4224.0,Enterprise,Charlotte,NC,Tier 2,54.0,Company Size Band: Enterprise; Industry: Professional Services,High
+Oakridge Manufacturing 2,oakridgemanufacturing2.com,Professional Services,1213.0,Enterprise,Minneapolis,MN,Tier 2,54.0,Company Size Band: Enterprise; Industry: Professional Services,High
+Silverline Education 2,silverlineeducation2.com,Professional Services,1338.0,Enterprise,Portland,OR,Tier 2,54.0,Company Size Band: Enterprise; Industry: Professional Services,High
+Xenith Financial 2,xenithfinancial2.com,Professional Services,1364.0,Enterprise,Phoenix,AZ,Tier 2,54.0,Company Size Band: Enterprise; Industry: Professional Services,High
+Frontier Digital 2,frontierdigital2.com,Professional Services,2398.0,Enterprise,New York,NY,Tier 2,54.0,Company Size Band: Enterprise; Industry: Professional Services,Medium
+CoreVista Technologies,corevistatechnologies.com,Professional Services,381.0,Upper Mid-Market,New York,NY,Tier 3,29.9,Industry: Professional Services,High
+DataPulse Inc,datapulseinc.com,Professional Services,63.0,Mid-Market,New York,NY,Tier 3,29.9,Industry: Professional Services,Medium
+FusionPoint Group,fusionpointgroup.com,Professional Services,539.0,Upper Mid-Market,Denver,CO,Tier 3,29.9,Industry: Professional Services,High
+QualityFirst Health,qualityfirsthealth.com,Professional Services,6.0,Micro,Charlotte,NC,Tier 3,29.9,Industry: Professional Services,High
+Yellowstone Energy,yellowstoneenergy.com,Professional Services,114.0,Mid-Market,Portland,OR,Tier 3,29.9,Industry: Professional Services,Medium
+Vantage Real Estate 2,vantagerealestate2.com,Professional Services,299.0,Upper Mid-Market,Boston,MA,Tier 3,29.9,Industry: Professional Services,High
+MeridianTech 3,meridiantech3.com,Professional Services,543.0,Upper Mid-Market,Denver,CO,Tier 3,29.9,Industry: Professional Services,High
+MeridianTech 2,meridiantech2.com,Financial Services,1642.0,Enterprise,Seattle,WA,Tier 3,29.5,Company Size Band: Enterprise; Industry: Financial Services,High
+Yield Analytics,yieldanalytics.com,Healthcare,4804.0,Enterprise,Phoenix,AZ,Tier 3,24.1,Company Size Band: Enterprise,Medium
+ClearView Health,clearviewhealth.com,Technology,1013.0,Enterprise,Charlotte,NC,Tier 3,24.1,Company Size Band: Enterprise,High
+KineticGrowth,kineticgrowth.com,Education,1037.0,Enterprise,Portland,OR,Tier 3,24.1,Company Size Band: Enterprise,Medium
+SummitView,summitview.com,Energy,1080.0,Enterprise,San Francisco,CA,Tier 3,24.1,Company Size Band: Enterprise,Medium
+Westfield Retail,westfieldretail.com,Manufacturing,1039.0,Enterprise,Minneapolis,MN,Tier 3,24.1,Company Size Band: Enterprise,Medium
+Elevate Partners 2,elevatepartners2.com,Healthcare,1176.0,Enterprise,Miami,FL,Tier 3,24.1,Company Size Band: Enterprise,High
+FusionPoint Group 2,fusionpointgroup2.com,Manufacturing,4761.0,Enterprise,New York,NY,Tier 3,24.1,Company Size Band: Enterprise,High
+JetStream Technologies 2,jetstreamtechnologies2.com,Retail & E-Commerce,1291.0,Enterprise,Charlotte,NC,Tier 3,24.1,Company Size Band: Enterprise,Medium
+Apex Digital 3,apexdigital3.com,Manufacturing,2548.0,Enterprise,Portland,OR,Tier 3,24.1,Company Size Band: Enterprise,High
+Brightwave Solutions 3,brightwavesolutions3.com,Manufacturing,3838.0,Enterprise,Atlanta,GA,Tier 3,24.1,Company Size Band: Enterprise,Medium
+CoreVista Technologies 3,corevistatechnologies3.com,Technology,2273.0,Enterprise,New York,NY,Tier 3,24.1,Company Size Band: Enterprise,High
+Pinnacle Group 3,pinnaclegroup3.com,Education,1496.0,Enterprise,Minneapolis,MN,Tier 3,24.1,Company Size Band: Enterprise,Medium
+Velocity Digital,velocitydigital.com,Financial Services,50.0,Small,Miami,FL,Tier 3,12.2,Company Size Band: Small; Industry: Financial Services,High
+Unified Commerce 3,unifiedcommerce3.com,Financial Services,21.0,Small,Minneapolis,MN,Tier 3,12.2,Company Size Band: Small; Industry: Financial Services,Medium
+Keystone Dynamics,keystonedynamics.com,Retail & E-Commerce,45.0,Small,San Francisco,CA,Tier 3,6.8,Company Size Band: Small,High
+Radiant Energy,radiantenergy.com,Technology,35.0,Small,Denver,CO,Tier 3,6.8,Company Size Band: Small,High
+Vantage Real Estate,vantagerealestate.com,Nonprofit,17.0,Small,Minneapolis,MN,Tier 3,6.8,Company Size Band: Small,High
+AccelPoint,accelpoint.com,Technology,22.0,Small,Dallas,TX,Tier 3,6.8,Company Size Band: Small,High
+Embark Solutions,embarksolutions.com,Healthcare,14.0,Small,Seattle,WA,Tier 3,6.8,Company Size Band: Small,Medium
+InsightForge,insightforge.com,Healthcare,36.0,Small,Seattle,WA,Tier 3,6.8,Company Size Band: Small,High
+Optima Group,optimagroup.com,Healthcare,12.0,Small,Dallas,TX,Tier 3,6.8,Company Size Band: Small,High
+PrimeEdge,primeedge.com,,38.0,Small,Minneapolis,MN,Tier 3,6.8,Company Size Band: Small,Medium
+TechVantage,techvantage.com,Technology,14.0,Small,Austin,TX,Tier 3,6.8,Company Size Band: Small,High
+CoreVista Technologies 2,corevistatechnologies2.com,Retail & E-Commerce,27.0,Small,Seattle,WA,Tier 3,6.8,Company Size Band: Small,High
+Innovate Labs 2,innovatelabs2.com,Technology,30.0,Small,Denver,CO,Tier 3,6.8,Company Size Band: Small,High
+Unified Commerce 2,unifiedcommerce2.com,Education,34.0,Small,Seattle,WA,Tier 3,6.8,Company Size Band: Small,Medium
+ClearView Health 2,clearviewhealth2.com,Technology,39.0,Small,Austin,TX,Tier 3,6.8,Company Size Band: Small,High
+Embark Solutions 2,embarksolutions2.com,Healthcare,30.0,Small,Chicago,IL,Tier 3,6.8,Company Size Band: Small,Medium
+Northstar Manufacturing 2,northstarmanufacturing2.com,Retail & E-Commerce,14.0,Small,Portland,OR,Tier 3,6.8,Company Size Band: Small,High
+SummitView 2,summitview2.com,Technology,39.0,Small,Atlanta,GA,Tier 3,6.8,Company Size Band: Small,High
+Velocity Digital 2,velocitydigital2.com,Real Estate,14.0,Small,San Francisco,CA,Tier 3,6.8,Company Size Band: Small,High
+Westfield Retail 2,westfieldretail2.com,Manufacturing,50.0,Small,Charlotte,NC,Tier 3,6.8,Company Size Band: Small,High
+XcelRate 2,xcelrate2.com,Healthcare,22.0,Small,Charlotte,NC,Tier 3,6.8,Company Size Band: Small,High
+Yellowstone Energy 2,yellowstoneenergy2.com,,26.0,Small,Chicago,IL,Tier 3,6.8,Company Size Band: Small,Medium
+Keystone Dynamics 3,keystonedynamics3.com,Healthcare,11.0,Small,Nashville,TN,Tier 3,6.8,Company Size Band: Small,High
+Luminary Health 3,luminaryhealth3.com,Healthcare,25.0,Small,Charlotte,NC,Tier 3,6.8,Company Size Band: Small,High
+NovaStar Capital 3,novastarcapital3.com,Healthcare,14.0,Small,Portland,OR,Tier 3,6.8,Company Size Band: Small,High
+Radiant Energy 3,radiantenergy3.com,Retail & E-Commerce,13.0,Small,New York,NY,Tier 3,6.8,Company Size Band: Small,Medium
+Silverline Education 3,silverlineeducation3.com,Manufacturing,13.0,Small,Boston,MA,Tier 3,6.8,Company Size Band: Small,High
+TrueNorth Consulting,truenorthconsulting.com,Financial Services,7.0,Micro,Phoenix,AZ,Tier 3,5.4,Industry: Financial Services,High
+Xenith Financial,xenithfinancial.com,Financial Services,800.0,Upper Mid-Market,Phoenix,AZ,Tier 3,5.4,Industry: Financial Services,Medium
+BlueSky Ventures,blueskyventures.com,Financial Services,436.0,Upper Mid-Market,San Francisco,CA,Tier 3,5.4,Industry: Financial Services,Medium
+Frontier Digital,frontierdigital.com,Financial Services,,,Denver,CO,Tier 3,5.4,Industry: Financial Services,Medium
+Resolute Partners,resolutepartners.com,Financial Services,8.0,Micro,Austin,TX,Tier 3,5.4,Industry: Financial Services,High
+Brightwave Solutions 2,brightwavesolutions2.com,Financial Services,112.0,Mid-Market,Austin,TX,Tier 3,5.4,Industry: Financial Services,High
+KineticGrowth 2,kineticgrowth2.com,Financial Services,7507.0,Large Enterprise,New York,NY,Tier 3,5.4,Industry: Financial Services,High
+PrimeEdge 2,primeedge2.com,Financial Services,273.0,Upper Mid-Market,Phoenix,AZ,Tier 3,5.4,Industry: Financial Services,High
+Uplift Education 2,uplifteducation2.com,Financial Services,5.0,Micro,Austin,TX,Tier 3,5.4,Industry: Financial Services,High
+Apex Digital,apexdigital.com,Retail & E-Commerce,9.0,Micro,Nashville,TN,Tier 3,0.0,Limited data — manual review recommended,High
+Brightwave Solutions,brightwavesolutions.com,Healthcare,251.0,Upper Mid-Market,Boston,MA,Tier 3,0.0,Limited data — manual review recommended,Medium
+Elevate Partners,elevatepartners.com,Technology,492.0,Upper Mid-Market,Miami,FL,Tier 3,0.0,Limited data — manual review recommended,High
+GreenPath Analytics,greenpathanalytics.com,Manufacturing,105.0,Mid-Market,Austin,TX,Tier 3,0.0,Limited data — manual review recommended,High
+Harbor Systems,harborsystems.com,Healthcare,156.0,Mid-Market,Miami,FL,Tier 3,0.0,Limited data — manual review recommended,Medium
+Innovate Labs,innovatelabs.com,Healthcare,202.0,Upper Mid-Market,Boston,MA,Tier 3,0.0,Limited data — manual review recommended,Medium
+NovaStar Capital,novastarcapital.com,Technology,246.0,Upper Mid-Market,Boston,MA,Tier 3,0.0,Limited data — manual review recommended,High
+Oakridge Manufacturing,oakridgemanufacturing.com,Technology,6.0,Micro,Boston,MA,Tier 3,0.0,Limited data — manual review recommended,High
+Pinnacle Group,pinnaclegroup.com,Healthcare,85.0,Mid-Market,Nashville,TN,Tier 3,0.0,Limited data — manual review recommended,High
+Quantum Services,quantumservices.com,Manufacturing,,,Minneapolis,MN,Tier 3,0.0,Limited data — manual review recommended,Medium
+Silverline Education,silverlineeducation.com,Technology,965.0,Upper Mid-Market,Phoenix,AZ,Tier 3,0.0,Limited data — manual review recommended,High
+Unified Commerce,unifiedcommerce.com,Real Estate,183.0,Mid-Market,Phoenix,AZ,Tier 3,0.0,Limited data — manual review recommended,High
+WaveForm Media,waveformmedia.com,Retail & E-Commerce,8.0,Micro,Denver,CO,Tier 3,0.0,Limited data — manual review recommended,High
+DynaCore Systems,dynacoresystems.com,Healthcare,,,Miami,FL,Tier 3,0.0,Limited data — manual review recommended,Medium
+GlobalReach Corp,globalreachcorp.com,Real Estate,150.0,Mid-Market,Charlotte,NC,Tier 3,0.0,Limited data — manual review recommended,High
+Highline Services,highlineservices.com,Education,65.0,Mid-Market,Charlotte,NC,Tier 3,0.0,Limited data — manual review recommended,High
+JetStream Technologies,jetstreamtechnologies.com,Manufacturing,223.0,Upper Mid-Market,Minneapolis,MN,Tier 3,0.0,Limited data — manual review recommended,High
+Lighthouse Financial,lighthousefinancial.com,Education,6668.0,Large Enterprise,Boston,MA,Tier 3,0.0,Limited data — manual review recommended,Medium
+Momentum Labs,momentumlabs.com,,859.0,Upper Mid-Market,New York,NY,Tier 3,0.0,Limited data — manual review recommended,Medium
+Northstar Manufacturing,northstarmanufacturing.com,Technology,99.0,Mid-Market,Dallas,TX,Tier 3,0.0,Limited data — manual review recommended,High
+Uplift Education,uplifteducation.com,Technology,,,Charlotte,NC,Tier 3,0.0,Limited data — manual review recommended,Low
+XcelRate,xcelrate.com,Energy,252.0,Upper Mid-Market,Miami,FL,Tier 3,0.0,Limited data — manual review recommended,High
+Apex Digital 2,apexdigital2.com,Healthcare,214.0,Upper Mid-Market,Nashville,TN,Tier 3,0.0,Limited data — manual review recommended,High
+DataPulse Inc 2,datapulseinc2.com,Manufacturing,,,Atlanta,GA,Tier 3,0.0,Limited data — manual review recommended,Medium
+GreenPath Analytics 2,greenpathanalytics2.com,Healthcare,82.0,Mid-Market,Phoenix,AZ,Tier 3,0.0,Limited data — manual review recommended,High
+Harbor Systems 2,harborsystems2.com,Education,79.0,Mid-Market,Miami,FL,Tier 3,0.0,Limited data — manual review recommended,High
+Keystone Dynamics 2,keystonedynamics2.com,Technology,,,San Francisco,CA,Tier 3,0.0,Limited data — manual review recommended,Medium
+Luminary Health 2,luminaryhealth2.com,Healthcare,937.0,Upper Mid-Market,Phoenix,AZ,Tier 3,0.0,Limited data — manual review recommended,High
+NovaStar Capital 2,novastarcapital2.com,Technology,178.0,Mid-Market,Nashville,TN,Tier 3,0.0,Limited data — manual review recommended,High
+Pinnacle Group 2,pinnaclegroup2.com,Retail & E-Commerce,5751.0,Large Enterprise,Charlotte,NC,Tier 3,0.0,Limited data — manual review recommended,High
+Quantum Services 2,quantumservices2.com,Technology,7761.0,Large Enterprise,Seattle,WA,Tier 3,0.0,Limited data — manual review recommended,High
+Radiant Energy 2,radiantenergy2.com,Technology,619.0,Upper Mid-Market,Chicago,IL,Tier 3,0.0,Limited data — manual review recommended,Medium
+TrueNorth Consulting 2,truenorthconsulting2.com,Technology,229.0,Upper Mid-Market,Minneapolis,MN,Tier 3,0.0,Limited data — manual review recommended,Medium
+WaveForm Media 2,waveformmedia2.com,Healthcare,74.0,Mid-Market,Miami,FL,Tier 3,0.0,Limited data — manual review recommended,Medium
+Yield Analytics 2,yieldanalytics2.com,Real Estate,296.0,Upper Mid-Market,Denver,CO,Tier 3,0.0,Limited data — manual review recommended,High
+Zenith Partners 2,zenithpartners2.com,Real Estate,600.0,Upper Mid-Market,Austin,TX,Tier 3,0.0,Limited data — manual review recommended,High
+AccelPoint 2,accelpoint2.com,Real Estate,7.0,Micro,Charlotte,NC,Tier 3,0.0,Limited data — manual review recommended,High
+BlueSky Ventures 2,blueskyventures2.com,Technology,63.0,Mid-Market,Minneapolis,MN,Tier 3,0.0,Limited data — manual review recommended,High
+DynaCore Systems 2,dynacoresystems2.com,Technology,80.0,Mid-Market,Boston,MA,Tier 3,0.0,Limited data — manual review recommended,High
+GlobalReach Corp 2,globalreachcorp2.com,,5.0,Micro,Nashville,TN,Tier 3,0.0,Limited data — manual review recommended,Medium
+Highline Services 2,highlineservices2.com,Education,282.0,Upper Mid-Market,Denver,CO,Tier 3,0.0,Limited data — manual review recommended,High
+InsightForge 2,insightforge2.com,Manufacturing,7.0,Micro,Dallas,TX,Tier 3,0.0,Limited data — manual review recommended,Medium
+Lighthouse Financial 2,lighthousefinancial2.com,Manufacturing,140.0,Mid-Market,New York,NY,Tier 3,0.0,Limited data — manual review recommended,High
+Momentum Labs 2,momentumlabs2.com,,264.0,Upper Mid-Market,Miami,FL,Tier 3,0.0,Limited data — manual review recommended,Medium
+Optima Group 2,optimagroup2.com,Healthcare,59.0,Mid-Market,Phoenix,AZ,Tier 3,0.0,Limited data — manual review recommended,High
+QualityFirst Health 2,qualityfirsthealth2.com,Real Estate,,,San Francisco,CA,Tier 3,0.0,Limited data — manual review recommended,Medium
+Resolute Partners 2,resolutepartners2.com,,166.0,Mid-Market,Phoenix,AZ,Tier 3,0.0,Limited data — manual review recommended,Medium
+TechVantage 2,techvantage2.com,Technology,52.0,Mid-Market,Atlanta,GA,Tier 3,0.0,Limited data — manual review recommended,High
+DataPulse Inc 3,datapulseinc3.com,Technology,111.0,Mid-Market,Atlanta,GA,Tier 3,0.0,Limited data — manual review recommended,High
+Elevate Partners 3,elevatepartners3.com,Healthcare,364.0,Upper Mid-Market,Austin,TX,Tier 3,0.0,Limited data — manual review recommended,High
+FusionPoint Group 3,fusionpointgroup3.com,Energy,7.0,Micro,Austin,TX,Tier 3,0.0,Limited data — manual review recommended,High
+GreenPath Analytics 3,greenpathanalytics3.com,Healthcare,181.0,Mid-Market,Boston,MA,Tier 3,0.0,Limited data — manual review recommended,High
+Harbor Systems 3,harborsystems3.com,Education,839.0,Upper Mid-Market,Portland,OR,Tier 3,0.0,Limited data — manual review recommended,High
+Innovate Labs 3,innovatelabs3.com,Nonprofit,242.0,Upper Mid-Market,Portland,OR,Tier 3,0.0,Limited data — manual review recommended,High
+Oakridge Manufacturing 3,oakridgemanufacturing3.com,Education,268.0,Upper Mid-Market,Minneapolis,MN,Tier 3,0.0,Limited data — manual review recommended,High
+Quantum Services 3,quantumservices3.com,Healthcare,791.0,Upper Mid-Market,Denver,CO,Tier 3,0.0,Limited data — manual review recommended,Medium
+TrueNorth Consulting 3,truenorthconsulting3.com,Technology,118.0,Mid-Market,Portland,OR,Tier 3,0.0,Limited data — manual review recommended,High
